@@ -187,7 +187,7 @@ plt.show()
 # Finding: Coastal Express had the best delivery track record,
 # with 92.48% of shipments arriving on time or early.
 # Therefore this carrier is the most reliable for meeting promised delivery times and should be used for time sensitive shipments 
-# becuase of their reliable track record. Gulf parcel had the lowest on time delivery rate and should be compared to the othe carriers and should not be used for extremly time sensitive shipments.
+# becuase of their reliable track record. Gulf parcel had the lowest on time delivery rate compared to the other carriers and should not be used for extremly time sensitive shipments.
 
 # ── 7. BUSINESS QUESTION 3 ────────────────────────────────────
 # [Which carrier has the highest shipping costs?]
