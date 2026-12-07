@@ -7,7 +7,7 @@
 # How to run
 
 1. Download the repository and open the project folder in VS Code.
-2. Install the required packages: pip install pandas matplotlib seaborn
+2. Install the required packages: pip install pandas matplotlib
 3. Make sure the data and charts folders are in the project folder.
 4. Run `python capstone_abigail_alvarez.py` in the terminal.
 5. View the generated charts in charts and cleaned dataset in data.
