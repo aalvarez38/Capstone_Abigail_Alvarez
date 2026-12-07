@@ -9,8 +9,8 @@ Business Questions:
   3. [Which carrier has the highest shipping costs?]
 
 AI Disclosure: [Google AI was used to figure out how to download matplotlib and seaborn.
-ChatGPT was used to assist with data cleaning,creating charts, troubleshooting Python errors, and
- verifying output.]
+ChatGPT was used to assist with data cleaning, troubleshooting Python errors,
+ verifying output and verifying if charts were setup correctly.
 """
 
 import pandas as pd
